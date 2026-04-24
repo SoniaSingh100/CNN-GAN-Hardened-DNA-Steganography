@@ -1,7 +1,5 @@
 # CNN-GAN-Hardened-DNA-Steganography
 
-# CNN-GAN Hardened DNA Steganography
-
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO_NAME/blob/main/cnn_gan_dna_steg.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red)
